@@ -6,6 +6,7 @@ import App from './App.jsx'
 // ReactDOM.createRoot
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    {/* simple function */}
+    <App /> 
   </StrictMode>,
 )
